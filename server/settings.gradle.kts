@@ -1,0 +1,1 @@
+rootProject.name = "com.yunboyang.mediaplayer_backend"
